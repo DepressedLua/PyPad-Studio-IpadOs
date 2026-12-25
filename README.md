@@ -1,4 +1,8 @@
 # PyPad Studio — Среда разработки Python 3 для iPadOS 16+
+![Platform](https://shields.io)
+![Language](https://shields.io)
+![Python](https://shields.io)
+[![Build Status](https://github.com)](https://github.com)
 
 **PyPad Studio** — это лёгкая нативная среда разработки (IDE) на языке Python 3, созданная на SwiftUI специально для iPadOS 16 и новее. Пишите, тестируйте и запускайте скрипты на Python прямо на iPad без подключения к ПК, Mac или удалённым серверам.
 
